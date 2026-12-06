@@ -1,0 +1,60 @@
+{
+  "title": "Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025",
+  "title_nl": "Inburgeringsexamen en naturalisatie: officiële slagingspercentages 2021–2026, DUO-voortgangscijfers en CBS-cijfers over het Nederlanderschap 1985–2025",
+  "short_description": "Open dataset by Inburgering Examen (https://inburgering-examen.nl/): Dutch naturalisation statistics from CBS (1985–2025, by procedure and former nationality), IND naturalisation figures 2021–Aug 2026, official pass rates of the inburgeringsexamen (A2/B1/B2, 2026) and the Staatsexamen NT2 (2021–2025), DUO progress data for Wi2013 and Wi2021, and the naturalisation and exam rules. Official sources only, CC BY 4.0.",
+  "keywords": [
+    "inburgeringsexamen",
+    "inburgering",
+    "naturalisatie",
+    "Nederlanderschap",
+    "Staatsexamen NT2",
+    "KNM",
+    "Netherlands",
+    "Nederland",
+    "naturalisation",
+    "citizenship",
+    "civic integration",
+    "CBS",
+    "DUO",
+    "IND",
+    "open data"
+  ],
+  "author": "Nesra Vomigarbi",
+  "publisher_brand": "Inburgering Examen",
+  "website": "https://inburgering-examen.nl/",
+  "website_en": "https://inburgering-examen.nl/en/",
+  "related_pages": [
+    "https://inburgering-examen.nl/naturalisatie/",
+    "https://inburgering-examen.nl/knm-examen/",
+    "https://inburgering-examen.nl/oefenexamen/a2/",
+    "https://inburgering-examen.nl/staatsexamen-nt2/",
+    "https://inburgering-examen.nl/wet-inburgering-2021/"
+  ],
+  "license": "CC-BY-4.0",
+  "language": [
+    "nl",
+    "en"
+  ],
+  "version": "1.0.0",
+  "date_checked": "2026-12-06",
+  "temporal_coverage": "1985-01-01/2026-10-31",
+  "spatial_coverage": "Netherlands (NL), with municipalities for Wi2021",
+  "upload_type": "dataset",
+  "files": [
+    "cbs_verkrijging_nederlanderschap_jaar_regeling_1985_2025.csv",
+    "cbs_verkrijging_nederlanderschap_regeling_1985_2024.csv",
+    "cbs_nationaliteitswijzigingen_vorige_nationaliteit_2022_2025.csv",
+    "ind_naturalisatie_aanvragen_beslissingen_2021_2026.csv",
+    "cvte_staatsexamen_nt2_afnames_slagingspercentages_2021_2025.csv",
+    "inburgeringsexamen_slagingspercentages_2026_kamerantwoord.csv",
+    "duo_wi2013_voortgang_cohort_doelgroep.csv",
+    "duo_wi2013_examenniveau_cohort_doelgroep.csv",
+    "duo_wi2013_mediaan_inburgeringstijd_maanden.csv",
+    "duo_wi2021_instroom_uitstroom_leerroute_landelijk.csv",
+    "duo_wi2021_instroom_gemeente_cohort_doelgroep.csv",
+    "regels_inburgering_naturalisatie.csv",
+    "bronnen.csv"
+  ],
+  "repository": "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026",
+  "suggested_citation": "Vomigarbi, N. (2026). Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025 (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/inburgering-examen-nederland-2026"
+}

@@ -1,0 +1,16 @@
+[package]
+name = "inburgering-examen-nederland"
+version = "1.0.0"
+edition = "2021"
+description = "Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexamen and Staatsexamen NT2 pass rates and DUO integration data as CSV"
+license = "CC-BY-4.0"
+authors = ["Nesra Vomigarbi"]
+homepage = "https://inburgering-examen.nl/"
+repository = "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026"
+documentation = "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026#readme"
+readme = "README.md"
+keywords = ["netherlands", "citizenship", "naturalisation", "dataset", "statistics"]
+categories = ["science"]
+include = ["src/**", "data/*.csv", "README.md", "LICENSE", "CITATION.cff", "Cargo.toml"]
+
+[dependencies]

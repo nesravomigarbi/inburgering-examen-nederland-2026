@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.egg-info/
+packages/rust/target/
+node_modules/
+*.gem
+_raw/

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inburgering-examen-nederland"
+version = "1.0.0"
+description = "Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexamen and Staatsexamen NT2 pass rates, DUO Wi2013/Wi2021 progress data and naturalisation rules as CSV."
+readme = "PACKAGE_README.md"
+license = "CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Nesra Vomigarbi" }]
+maintainers = [{ name = "Nesra Vomigarbi" }]
+keywords = ["inburgeringsexamen", "inburgering", "naturalisatie", "Nederlanderschap", "Staatsexamen NT2", "Netherlands", "naturalisation", "citizenship", "CBS", "open data", "dataset"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Natural Language :: German",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Topic :: Sociology",
+  "Typing :: Typed",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://inburgering-examen.nl/"
+Repository = "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026"
+Documentation = "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026#readme"
+"Bug Tracker" = "https://github.com/nesravomigarbi/inburgering-examen-nederland-2026/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/inburgering_examen_nederland", "data/*.csv", "tests", "PACKAGE_README.md", "LICENSE", "CITATION.cff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inburgering_examen_nederland"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "inburgering_examen_nederland/data"
