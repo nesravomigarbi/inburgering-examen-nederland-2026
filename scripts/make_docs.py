@@ -151,11 +151,10 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 
 > Vomigarbi, N. (2026). *{TITLE}* (Version {VERSION}) [Data set]. {REPO}
 
-{also}
 Interactive practice tool built on this dataset: [Inburgering Examen]({SITE})
 
 Interactieve oefentool op basis van deze data: [Inburgering Examen]({SITE})
-'''
+{('\n' + also) if also else ''}'''
 open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8').write(README)
 
 DESC = (f'Open dataset by Inburgering Examen ({SITE}): Dutch naturalisation statistics from CBS (1985–2025, by procedure and former nationality), '

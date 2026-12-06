@@ -120,7 +120,27 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 
 > Vomigarbi, N. (2026). *Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025* (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/inburgering-examen-nederland-2026
 
-
 Interactive practice tool built on this dataset: [Inburgering Examen](https://inburgering-examen.nl/)
 
 Interactieve oefentool op basis van deze data: [Inburgering Examen](https://inburgering-examen.nl/)
+
+## Also available on
+
+- [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
+- [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)
+- [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/inburgering-examen-nl-2026)
+- [Wikidata (Q142394867)](https://www.wikidata.org/wiki/Q142394867)
+- [Tableau Public](https://public.tableau.com/app/profile/nesra.vomigarbi/viz/Netherlandsnaturalisations20102025InburgeringExamendataset/Sheet1)
+- [Datawrapper](https://datawrapper.dwcdn.net/6O1rP/1/)
+- [Flourish](https://public.flourish.studio/visualisation/31161822/)
+
+## Code packages
+
+The same CSV files are bundled, unchanged, in small loader packages (all CC BY 4.0, version 1.0.0):
+
+| Language | Package | Source |
+|---|---|---|
+| Python | `pip install inburgering-examen-nederland` | `pyproject.toml`, `src/` |
+| Rust | `cargo add inburgering-examen-nederland` | `packages/rust` |
+| Ruby | `gem install inburgering_examen_nederland` | `packages/ruby` |
+| PHP | `composer require nesravomigarbi/inburgering-examen-nederland` | [inburgering-examen-nederland-php](https://github.com/nesravomigarbi/inburgering-examen-nederland-php) |
