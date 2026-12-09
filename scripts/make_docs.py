@@ -65,6 +65,7 @@ Interactive practice tool built on this dataset: [Inburgering Examen]({SITE})
 
 **Version {VERSION} · Data checked on {CHECKED} · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, Inburgering Examen ([inburgering-examen.nl]({SITE}))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002277.svg)](https://doi.org/10.5281/zenodo.25002277) [10.5281/zenodo.25002277](https://doi.org/10.5281/zenodo.25002277) (all versions: [10.5281/zenodo.25002276](https://doi.org/10.5281/zenodo.25002276)) · Zenodo record: https://zenodo.org/records/25002277
 *Dutch title: {TITLE_NL}*
 
 Inburgering Examen is an independent exam-preparation site. It is not a government service and does not speak for DUO, the IND, CBS, the CvTE or any Dutch authority.
@@ -149,7 +150,7 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 - DUO open data is free of copyright and free to reuse (DUO).
 - Laws are not protected by copyright (art. 11 Auteurswet). IND, CvTE and parliamentary figures are facts quoted with their source; the documents themselves are not reproduced.
 
-> Vomigarbi, N. (2026). *{TITLE}* (Version {VERSION}) [Data set]. {REPO}
+> Vomigarbi, N. (2026). *{TITLE}* (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002277
 
 Interactive practice tool built on this dataset: [Inburgering Examen]({SITE})
 
@@ -167,7 +168,7 @@ meta = {
  'license': 'CC-BY-4.0', 'language': ['nl', 'en'], 'version': VERSION, 'date_checked': CHECKED_ISO,
  'temporal_coverage': '1985-01-01/2026-10-31', 'spatial_coverage': 'Netherlands (NL), with municipalities for Wi2021', 'upload_type': 'dataset',
  'files': [f for f, _ in FILES], 'repository': REPO,
- 'suggested_citation': f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. {REPO}',
+ 'suggested_citation': f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002277',
 }
 json.dump(meta, open(os.path.join(ROOT, 'metadata.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 open(os.path.join(ROOT, 'CITATION.cff'), 'w', encoding='utf-8').write(f'''cff-version: 1.2.0
@@ -180,7 +181,11 @@ authors:
 type: dataset
 version: {VERSION}
 date-released: "{CHECKED_ISO}"
+doi: 10.5281/zenodo.25002277
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25002277
+    description: "Zenodo"
   - type: doi
     value: 10.17632/4fzbmpw2c8.1
     description: "Mendeley Data"

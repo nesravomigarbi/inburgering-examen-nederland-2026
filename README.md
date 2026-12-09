@@ -6,6 +6,7 @@ Interactive practice tool built on this dataset: [Inburgering Examen](https://in
 
 **Version 1.0.0 · Data checked on 6 December 2026 · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, Inburgering Examen ([inburgering-examen.nl](https://inburgering-examen.nl/))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002277.svg)](https://doi.org/10.5281/zenodo.25002277) [10.5281/zenodo.25002277](https://doi.org/10.5281/zenodo.25002277) (all versions: [10.5281/zenodo.25002276](https://doi.org/10.5281/zenodo.25002276)) · Zenodo record: https://zenodo.org/records/25002277
 *Dutch title: Inburgeringsexamen en naturalisatie: officiële slagingspercentages 2021–2026, DUO-voortgangscijfers en CBS-cijfers over het Nederlanderschap 1985–2025*
 
 Inburgering Examen is an independent exam-preparation site. It is not a government service and does not speak for DUO, the IND, CBS, the CvTE or any Dutch authority.
@@ -118,7 +119,7 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 - DUO open data is free of copyright and free to reuse (DUO).
 - Laws are not protected by copyright (art. 11 Auteurswet). IND, CvTE and parliamentary figures are facts quoted with their source; the documents themselves are not reproduced.
 
-> Vomigarbi, N. (2026). *Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025* (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/inburgering-examen-nederland-2026
+> Vomigarbi, N. (2026). *Dutch Civic Integration Exam and Naturalisation: Official Pass Rates 2021–2026, DUO Progress Data and CBS Naturalisation Statistics 1985–2025* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002277
 
 Interactive practice tool built on this dataset: [Inburgering Examen](https://inburgering-examen.nl/)
 
@@ -126,6 +127,7 @@ Interactieve oefentool op basis van deze data: [Inburgering Examen](https://inbu
 
 ## Also available on
 
+- [Zenodo (DOI 10.5281/zenodo.25002277)](https://doi.org/10.5281/zenodo.25002277)
 - [Mendeley Data (DOI 10.17632/4fzbmpw2c8.1)](https://doi.org/10.17632/4fzbmpw2c8.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)

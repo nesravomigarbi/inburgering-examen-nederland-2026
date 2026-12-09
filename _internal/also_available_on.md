@@ -1,5 +1,6 @@
 ## Also available on
 
+- [Zenodo (DOI 10.5281/zenodo.25002277)](https://doi.org/10.5281/zenodo.25002277)
 - [Mendeley Data (DOI 10.17632/4fzbmpw2c8.1)](https://doi.org/10.17632/4fzbmpw2c8.1)
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/inburgering-examen-nederland-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/dutch-naturalisation-and-inburgering-exam-19852026)
