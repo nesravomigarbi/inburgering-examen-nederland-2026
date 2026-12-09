@@ -180,6 +180,10 @@ authors:
 type: dataset
 version: {VERSION}
 date-released: "{CHECKED_ISO}"
+identifiers:
+  - type: doi
+    value: 10.17632/4fzbmpw2c8.1
+    description: "Mendeley Data"
 license: CC-BY-4.0
 url: "{SITE}"
 repository-code: "{REPO}"
